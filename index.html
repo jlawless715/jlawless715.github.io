@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jennifer Lawless | Data Science and Computing Researcher</title>
+<meta name="description" content="Jennifer Lawless is an M.S. Data Science graduate and adjunct professor at Seton Hall University researching causal inference, longitudinal modeling, human behavior, education, and sports analytics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14202e;--muted:#56626f;--paper:#fbfbfc;--panel:#f0f3f6;--line:#d9e0e6;--accent:#0b6b8c;--serif:'Newsreader',Georgia,'Times New Roman',serif;--sans:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.7 var(--serif);font-size:1.12rem}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{display:grid;grid-template-columns:280px minmax(0,1fr);gap:4rem;max-width:1100px;margin:0 auto;padding:0 1.5rem}
+aside{position:sticky;top:0;align-self:start;padding:3rem 0;height:100vh;display:flex;flex-direction:column}
+.headshot{width:180px;height:180px;border-radius:50%;background:var(--panel);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;text-align:center;font:500 .8rem/1.3 var(--sans);color:var(--muted);overflow:hidden}
+.headshot img{width:100%;height:100%;object-fit:cover}
+aside h1{font:600 1.7rem/1.2 var(--serif);margin:1.2rem 0 .2rem}
+aside .role{font:400 .95rem/1.5 var(--sans);color:var(--muted);margin:0}
+nav{margin-top:1.8rem;display:flex;flex-direction:column;gap:.15rem;font:500 .92rem var(--sans)}
+nav a{color:var(--muted);text-decoration:none;padding:.3rem 0 .3rem .8rem;border-left:2px solid var(--line)}
+nav a:hover,nav a.on{color:var(--ink);border-left-color:var(--accent)}
+.social{margin-top:auto;font:500 .9rem var(--sans);display:flex;flex-direction:column;gap:.3rem}
+main{padding:3rem 0 4rem;max-width:720px}
+section{padding:0 0 3.2rem}
+h2{font:600 1.65rem/1.25 var(--serif);margin:0 0 1rem;padding-bottom:.5rem;border-bottom:1px solid var(--line)}
+h3{font:600 1.2rem/1.35 var(--serif);margin:0 0 .2rem}
+p{margin:0 0 1rem}
+.lead{font-size:1.4rem;line-height:1.5;font-weight:400}
+.meta{font:400 .88rem/1.5 var(--sans);color:var(--muted);margin:0 0 .6rem}
+.status{background:var(--panel);border-left:3px solid var(--accent);padding:.8rem 1rem;font:400 .95rem/1.55 var(--sans);margin:1.4rem 0 0}
+ul{margin:0 0 1rem;padding-left:1.2rem}li{margin-bottom:.35rem}
+.theme{margin-bottom:1.3rem}
+.theme h3{font-size:1.1rem}
+.theme p{margin:0;color:#2a3745}
+.proj{border:1px solid var(--line);background:#fff;padding:1.4rem 1.5rem;margin-bottom:1.4rem}
+.proj dl{margin:.8rem 0 0;display:grid;grid-template-columns:7.5rem 1fr;gap:.6rem 1rem;font-size:1.02rem;line-height:1.6}
+.proj dt{font:600 .88rem/1.9 var(--sans);color:var(--accent)}
+.proj dd{margin:0}
+.proj.feat{border-left:3px solid var(--accent)}
+.mini{padding:.2rem 0 1rem;border-bottom:1px solid var(--line);margin-bottom:1rem}
+.mini:last-child{border:0}
+.mini p{margin:.2rem 0 0;font-size:1.02rem}
+.row{display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem;align-items:baseline}
+.row .meta{margin:0;white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem;padding:0;list-style:none}
+.tags li{margin:0;font:400 .86rem var(--sans);background:var(--panel);padding:.2rem .65rem;border-radius:3px}
+.skill h3{font:600 .95rem var(--sans);margin:1.1rem 0 .5rem}
+.btn{display:inline-block;background:var(--accent);color:#fff;font:600 .95rem var(--sans);padding:.7rem 1.3rem;border-radius:3px;text-decoration:none}
+.btn:hover{background:#09566f}
+.contact li{list-style:none;margin-bottom:.4rem}
+.contact{padding:0}
+footer{font:400 .85rem var(--sans);color:var(--muted);border-top:1px solid var(--line);padding-top:1rem}
+@media(max-width:860px){
+.wrap{display:block;padding:0 1.1rem}
+aside{position:static;height:auto;padding:2rem 0 0;align-items:center;text-align:center}
+.headshot{width:140px;height:140px}
+nav{flex-direction:row;overflow-x:auto;margin:1.2rem -1.1rem 0;padding:.5rem 1.1rem;gap:.4rem;position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);z-index:5;width:calc(100% + 2.2rem);white-space:nowrap}
+nav a{border:0;padding:.3rem .6rem}
+nav a.on{color:var(--accent)}
+.social{display:none}
+main{padding-top:2rem}
+.proj dl{grid-template-columns:1fr;gap:0}.proj dt{margin-top:.6rem;line-height:1.5}
+.row{grid-template-columns:1fr}.row .meta{white-space:normal}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<aside>
+  <!-- HEADSHOT: save your photo as assets/headshot.jpg, then replace the div below with: <div class="headshot"><img src="assets/headshot.jpg" alt="Portrait of Jennifer Lawless"></div> -->
+  <div class="headshot">Headshot<br>placeholder</div>
+  <h1>Jennifer Lawless</h1>
+  <p class="role">M.S. Data Science, Seton Hall University<br>Adjunct Professor, Mathematics &amp; Computer Science</p>
+  <nav aria-label="Sections">
+    <a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#teaching">Teaching</a><a href="#education">Education</a><a href="#industry">Industry</a><a href="#skills">Skills</a><a href="#cv">CV</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="social">
+    <a href="mailto:jlawless715@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/jennifer-lawless-756893216/">LinkedIn</a>
+    <!-- GITHUB: replace YOUR-USERNAME with your GitHub username -->
+    <a href="https://github.com/YOUR-USERNAME">GitHub</a>
+  </div>
+</aside>
+
+<main>
+<section id="about">
+  <p class="lead">I build and evaluate predictive models of human behavior and performance, and I am learning to ask the harder question underneath them: what actually causes the outcomes we observe?</p>
+  <p>I recently completed an M.S. in Data Science at Seton Hall University (4.0 GPA, summa cum laude), following a Master of Engineering in Computer Science at Cornell and a B.S. in Computer Science with a minor in Economics at Rensselaer. I now teach statistics and data mining as an adjunct professor at Seton Hall, which has sharpened how I think about both rigor and communication.</p>
+  <p>My work so far is in predictive and evaluative modeling, mostly in sports analytics. I am applying to PhD programs to build the causal, longitudinal, and human-centered foundations that would let me move from predicting outcomes to explaining and improving them.</p>
+  <p class="status"><strong>Current status:</strong> Adjunct Professor at Seton Hall University (since January 2026). Applying to PhD programs in computer science, data science, and computing for Fall 2027 entry.</p>
+</section>
+
+<section id="research">
+  <h2>Research interests</h2>
+  <p>My agenda centers on how people's behavior and outcomes unfold over time, and on how to model that responsibly. Four themes organize it.</p>
+  <div class="theme"><h3>Causal inference and evaluative modeling</h3>
+  <p>Prediction tells us who is at risk; causal methods tell us what would change the outcome. I want to study when observational data can support claims about interventions, and how to evaluate models by their usefulness for decisions, not only their accuracy.</p></div>
+  <div class="theme"><h3>Longitudinal modeling of persistence and engagement</h3>
+  <p>I am interested in trajectories rather than snapshots: how students persist in a course or program, how athletes sustain performance and avoid injury, and how engagement rises and decays. Teaching mixed undergraduate and graduate cohorts has made these questions concrete for me.</p></div>
+  <div class="theme"><h3>Computational social science and decision making</h3>
+  <p>I want to use data-driven methods to understand human choices in educational and competitive settings, where incentives, constraints, and context shape behavior in ways simple models miss.</p></div>
+  <div class="theme"><h3>Sports analytics</h3>
+  <p>Sports offer unusually rich longitudinal data on human performance and decision making, with clear outcomes and natural comparisons. My projects on injury risk, batting performance, and team success are my entry point, and I see them as a testbed for the methods above.</p></div>
+  <div class="theme"><h3>Human-centered data science</h3>
+  <p>Models that affect people raise questions of privacy, consent, and equitable access. I treat these as part of the research design, as I did in my injury-prediction work.</p></div>
+  <p>Methodologically, I work with supervised and ensemble learning, neural networks, regression and hypothesis testing, and feature engineering for behavioral data.</p>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <article class="proj feat">
+    <h3>Soccer Injury Risk Modeling</h3>
+    <p class="meta">Seton Hall University, Sep. 2025 to Dec. 2025</p>
+    <dl>
+      <dt>Objective</dt><dd>Predict significant injury risk (an absence of seven or more consecutive days) for Chinese university soccer players in the upcoming season, with targets above 85% accuracy and recall and a goal of outperforming public Kaggle solutions on the same dataset.</dd>
+      <dt>Methods</dt><dd>Extensive exploratory analysis and feature engineering, including composite Fitness and Wellness scores. Benchmarked eight classifiers: Logistic Regression, Random Forest, XGBoost, LightGBM, SVM, and three ensembles (soft voting, stacking, Bayesian model averaging), with feature selection and hyperparameter tuning, evaluated by cross-validation.</dd>
+      <dt>Results</dt><dd>The stacking ensemble performed best, with mean cross-validated accuracy of 0.951 and recall of 0.952, beating most public benchmarks.</dd>
+      <dt>What I learned</dt><dd>Engineered features that encode domain meaning mattered as much as model choice. The project also made clear that high accuracy is not the end of the question: deploying injury prediction raises issues of privacy, consent, and equal access to preventative care, and it points toward the longitudinal and causal questions I want to pursue.</dd>
+    </dl>
+  </article>
+
+  <article class="proj">
+    <h3>MLB Batting Average Prediction: Beyond the Box Score</h3>
+    <p class="meta">Seton Hall University, Mar. 2025 to May 2025</p>
+    <dl>
+      <dt>Objective</dt><dd>Predict a player's season batting average from historical performance, physical attributes, and team-level data, across a 150-year span in which the game itself changed.</dd>
+      <dt>Methods</dt><dd>Compared five regression and deep learning approaches: Neural Network, Random Forest, LSTM, support vector regression (with and without recursive feature elimination), and Linear Regression.</dd>
+      <!-- TODO: add your best model and its RMSE / R-squared to the Results line below -->
+      <dt>Results</dt><dd>The comparison showed clear performance tradeoffs between models, highlighted the effect of feature selection, and demonstrated the strengths of non-linear architectures for this problem.</dd>
+      <dt>What I learned</dt><dd>Sequence models such as LSTMs fit the longitudinal structure of a player's career, and a long historical record means that changing context has to be modeled, not ignored.</dd>
+    </dl>
+  </article>
+
+  <article class="proj">
+    <h3>NBA Team Success Prediction</h3>
+    <p class="meta">Seton Hall University, Oct. 2024 to Dec. 2024</p>
+    <dl>
+      <dt>Objective</dt><dd>Identify which team performance metrics (points, assists, rebounds, and others) are most predictive of season winning percentage.</dd>
+      <dt>Methods</dt><dd>Data mining and machine learning in Python and PyTorch, comparing a neural network, AdaBoost, Linear Regression, and K-Nearest Neighbors.</dd>
+      <!-- TODO: add your best model and its error metric to the Results line below -->
+      <dt>Results</dt><dd>Deep architectures outperformed the simpler baselines, indicating non-linear interactions among performance features.</dd>
+      <dt>What I learned</dt><dd>Interpretability matters when the goal is to tell coaches which metrics to focus on. Predictive power alone does not say what to change, which motivated my interest in causal approaches.</dd>
+    </dl>
+  </article>
+
+  <h3 style="margin:2rem 0 1rem">Additional projects</h3>
+  <div class="mini">
+    <div class="row"><h3>Statistical Analysis on Stress Detection</h3><span class="meta">Seton Hall, Oct. to Dec. 2024</span></div>
+    <p>In-depth analysis of a stress-detection dataset using outlier detection, Kolmogorov-Smirnov and chi-squared tests, multivariate linear regression, random forests, PCA, and support vector regression. This was my most direct work on human behavior and wellbeing data, and it grounded my interest in statistical inference.</p>
+  </div>
+  <div class="mini">
+    <div class="row"><h3>Analysis and Visualization of Optical Signal Quality Data</h3><span class="meta">Cornell, Feb. to May 2024</span></div>
+    <p>Parsed large daily JSON time-series files from optical labs across New York State and built a Python dashboard that surfaces trends and dips in signal quality. This was my first project on large-scale time-series data.</p>
+  </div>
+  <div class="mini">
+    <div class="row"><h3>Configurable VPC Builder with the AWS CDK</h3><span class="meta">Seton Hall, Jan. to May 2025</span></div>
+    <p>Java application that provisions custom AWS virtual private clouds from a JSON configuration, with dual-stack IPv4/IPv6 networking, automated subnet allocation, and multi-zone distribution. An engineering project that shows my systems background.</p>
+  </div>
+</section>
+
+<section id="teaching">
+  <h2>Teaching</h2>
+  <div class="mini">
+    <div class="row"><h3>Adjunct Professor</h3><span class="meta">Seton Hall University, Jan. 2026 to present</span></div>
+    <p>Independently designed and teach <em>MATH-1203: Statistics for Social Science</em> and <em>DASC-3010: Data Mining</em> for mixed undergraduate and graduate cohorts, responsible for course design, instruction, assignments, and grading. Data Mining combines weekly lectures with Python labs in scikit-learn on building and evaluating models. In Statistics I support students with varied quantitative backgrounds through targeted guidance and feedback.</p>
+  </div>
+  <div class="mini">
+    <div class="row"><h3>Graduate Teaching Assistant, Data Mining</h3><span class="meta">Seton Hall University, Aug. 2024 to Dec. 2025</span></div>
+    <p>Led weekly lab and discussion sessions for the undergraduate Data Mining course and graded assignments for every student.</p>
+  </div>
+  <div class="mini">
+    <div class="row"><h3>Statistics Tutor, Math Learning Lab</h3><span class="meta">Seton Hall University, 2024 to 2025</span></div>
+    <p>Tutored undergraduates in statistics through the Math Learning Lab program.</p>
+  </div>
+  <div class="mini">
+    <div class="row"><h3>Service: IEEE Student Branch</h3><span class="meta">Seton Hall University, 2024 to 2025</span></div>
+    <p>Co-founded the Seton Hall IEEE Student Branch and served as secretary, managing communications, meeting minutes, and event registration and reporting.</p>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="mini">
+    <div class="row"><h3>Seton Hall University</h3><span class="meta">Aug. 2024 to Dec. 2025</span></div>
+    <p class="meta">M.S., Data Science. GPA 4.0, summa cum laude. Graduate Merit Scholarship.</p>
+    <p>Data Mining, Machine Learning, Statistics for Data Science, Big Data Analytics, Network Analysis, Text Mining, Data Visualization, Data Engineering, Databases and SQL.</p>
+  </div>
+  <div class="mini">
+    <div class="row"><h3>Cornell University</h3><span class="meta">Aug. 2023 to May 2024</span></div>
+    <p class="meta">M.Eng., Computer Science. GPA 3.6, cum laude.</p>
+    <p>Intro to Machine Learning, Data Analytics, Intro to Computer Vision, Intro to Database Systems, Intro to Computer Networks, Operating Systems, Software Testing, Profiles in Leadership.</p>
+  </div>
+  <div class="mini">
+    <div class="row"><h3>Rensselaer Polytechnic Institute</h3><span class="meta">Aug. 2019 to Dec. 2022</span></div>
+    <p class="meta">B.S., Computer Science, minor in Economics. GPA 3.91, summa cum laude. Dean's Honor List every semester. Rensselaer Leadership Award.</p>
+    <p>Intro to Algorithms, Data Structures, Foundations of Computer Science, Database Systems, Intro to A.I., AI and Blockchain, Programming Languages, Principles of Software, Operating Systems, Intro to Formal Logic and A.I.</p>
+  </div>
+</section>
+
+<section id="industry">
+  <h2>Industry experience</h2>
+  <p>Six terms at United Parcel Service (Mahwah, NJ), from 2020 to 2025, in Enterprise Data Analytics and the Advanced Analytics Group. The work was applied data engineering and data governance at enterprise scale. It taught me how real data is structured, cleaned, and documented, which I now draw on in research.</p>
+  <div class="mini">
+    <div class="row"><h3>ISM Summer Intern, Enterprise Data Analytics</h3><span class="meta">Jun. to Aug. 2025</span></div>
+    <p>Built a web page in C# and HTML for the company's internal server, with Azure Active Directory authentication restricting access to an authorized group, and extended backend logic that tokenizes and outputs logical names of data elements.</p>
+  </div>
+  <div class="mini">
+    <div class="row"><h3>ISM Co-op, Advanced Analytics Group</h3><span class="meta">Jan. to Aug. 2023</span></div>
+    <p>Built data models in Erwin Data Modeler, wrote a Python program that retrieves dataset attributes through API calls, and authored the official process document for uploading elements to the Axon data governance repository.</p>
+  </div>
+  <div class="mini">
+    <div class="row"><h3>ISM Summer Intern, Advanced Analytics Group</h3><span class="meta">Summers 2020 to 2022</span></div>
+    <p>Wrote Python, Java, and SQL programs to parse, transform, and migrate metadata into the company's Metadata Services Repository. Enhanced enterprise data models and generated DDL scripts and JSON configuration files. Built tools that cleaned and validated large datasets and exported results to Excel.</p>
+  </div>
+</section>
+
+<section id="skills" class="skill">
+  <h2>Skills</h2>
+  <h3>Programming languages</h3>
+  <ul class="tags"><li>Python</li><li>R</li><li>SQL</li><li>Java</li><li>C</li><li>C++</li><li>C#</li><li>Solidity</li><li>PowerShell</li></ul>
+  <h3>Machine learning</h3>
+  <ul class="tags"><li>Supervised learning</li><li>Ensemble methods</li><li>Neural networks and LSTMs</li><li>Feature engineering</li><li>Predictive modeling</li><li>Text mining</li><li>Network analysis</li></ul>
+  <h3>Statistics</h3>
+  <ul class="tags"><li>Regression</li><li>Hypothesis testing</li><li>PCA</li><li>Outlier detection</li><li>Cross-validation</li><li>Quantitative modeling</li></ul>
+  <h3>Software and tools</h3>
+  <ul class="tags"><li>scikit-learn</li><li>PyTorch</li><li>TensorFlow</li><li>NumPy</li><li>SciPy</li><li>Matplotlib</li><li>Seaborn</li><li>Jupyter</li><li>Tableau</li><li>Power BI</li><li>Git and GitHub</li><li>AWS</li><li>Google Cloud</li><li>Erwin Data Modeler</li></ul>
+</section>
+
+<section id="cv">
+  <h2>Curriculum vitae</h2>
+  <p>My full CV lists teaching, projects, honors, and affiliations.</p>
+  <!-- CV: put your CV PDF in the assets folder and name it Jennifer_Lawless_CV.pdf -->
+  <p><a class="btn" href="assets/Jennifer_Lawless_CV.pdf">Download CV (PDF)</a></p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>I welcome conversations with faculty and researchers about shared interests and prospective advising.</p>
+  <ul class="contact">
+    <li><strong>Email:</strong> <a href="mailto:jlawless715@gmail.com">jlawless715@gmail.com</a></li>
+    <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/jennifer-lawless-756893216/">jennifer-lawless-756893216</a></li>
+    <li><strong>GitHub:</strong> <a href="https://github.com/YOUR-USERNAME">github.com/YOUR-USERNAME</a></li>
+    <li><strong>Location:</strong> New York, USA</li>
+  </ul>
+</section>
+<footer>&copy; 2026 Jennifer Lawless</footer>
+</main>
+</div>
+<script>
+(function(){var l=[].slice.call(document.querySelectorAll('nav a')),s=l.map(function(a){return document.querySelector(a.getAttribute('href'))});
+if(!('IntersectionObserver' in window))return;
+var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){l.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+x.target.id)})}})},{rootMargin:'-20% 0px -70% 0px'});
+s.forEach(function(x){o.observe(x)});})();
+</script>
+</body>
+</html>
