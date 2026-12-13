@@ -365,7 +365,7 @@
     }
 
     details dl {
-      margin: 0 0 .9rem;
+      margin: 0 0 1.6rem;
       display: grid;
       grid-template-columns: 6rem 1fr;
       gap: .3rem .8rem;
@@ -479,6 +479,106 @@
         font-size: 2rem
       }
     }
+
+    .edu {
+      gap: 1.4rem
+    }
+
+    .edu .card {
+      padding: 1.5rem 1.5rem;
+      line-height: 1.65
+    }
+
+    .edu .card p {
+      margin: 0 0 1rem
+    }
+
+    .edu ul.b {
+      margin: .3rem 0 0
+    }
+
+    .edu ul.b li {
+      margin-bottom: .45rem
+    }
+
+    .sch {
+      display: flex;
+      align-items: center;
+      gap: .8rem;
+      margin-bottom: .9rem
+    }
+
+    .sch img {
+      width: 52px;
+      height: 52px;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 12px;
+      padding: 4px;
+      flex: none
+    }
+
+    .sch h3 {
+      font-size: 1.1rem;
+      margin: 0
+    }
+
+    .ups {
+      display: flex;
+      align-items: center;
+      gap: 1.3rem;
+      background: #fff;
+      border: 3px solid var(--sky);
+      border-radius: 22px;
+      padding: 1.1rem 1.6rem;
+      margin-bottom: 1.3rem;
+      box-shadow: 0 6px 20px rgba(47, 127, 176, .12)
+    }
+
+    .ups img {
+      height: 72px;
+      width: auto;
+      max-width: 100px;
+      object-fit: contain;
+      flex: none
+    }
+
+    .ups h3 {
+      font: 400 1.9rem/1.1 var(--serif);
+      margin: 0
+    }
+
+    .ups p {
+      margin: .2rem 0 0;
+      font-size: .92rem;
+      color: var(--muted)
+    }
+
+    #skills h3 {
+      font-size: 1.1rem;
+      margin: 1.6rem 0 .7rem
+    }
+
+    #skills h2+h3 {
+      margin-top: 0
+    }
+
+    #skills .tags {
+      gap: .65rem;
+      margin: 0 0 .4rem
+    }
+
+    #skills .tags li {
+      padding: .35rem 1rem;
+      font-size: .92rem
+    }
+
+    @media(max-width:900px) {
+      .ups {
+        flex-direction: column;
+        text-align: center
+      }
+    }
   </style>
 </head>
 
@@ -491,7 +591,7 @@
       <nav aria-label="Sections">
         <a href="#about">About</a><a href="#education">Education</a><a href="#teaching">Teaching</a><a
           href="#industry">Industry</a><a href="#projects">Projects</a><a href="#research">Research Interests</a><a
-          href="#skills">Skills</a><a href="#cv">CV</a>
+          href="#skills">Skills</a><a href="#service">Service &amp; Affiliations</a><a href="#cv">CV</a>
       </nav>
     </aside>
 
@@ -539,9 +639,11 @@
 
       <section id="education">
         <h2>Education</h2>
-        <div class="grid g3">
+        <div class="grid g3 edu">
           <div class="card s" style="--c:var(--sky)">
-            <h3>Seton Hall University</h3>
+            <div class="sch"><img src="assets/seton-hall.jpg" alt="Seton Hall University logo">
+              <h3>Seton Hall University</h3>
+            </div>
             <p class="meta">M.S., Data Science <br> Aug. 2024 to Dec. 2025<br>GPA: 4.0</p>
             <p><strong>Coursework:</strong> Data Mining, Data Visualization, Databases and SQL, Statistics for Data
               Science, Big Data Analytics, Network Analysis, Data Engineering, Machine Learning, Text Mining</p>
@@ -553,7 +655,9 @@
             </ul>
           </div>
           <div class="card s" style="--c:var(--mint)">
-            <h3>Cornell University</h3>
+            <div class="sch"><img src="assets/cornell.png" alt="Cornell University logo">
+              <h3>Cornell University</h3>
+            </div>
             <p class="meta">M.Eng., Computer Science <br> Aug. 2023 to May 2024<br>GPA: 3.6</p>
             <p><strong>Coursework:</strong> Intro to Machine Learning, Data Analytics, Software Testing, Intro to
               Database Systems, Intro to Computer Networks, Intro to Computer Vision, Operating Systems, Profiles in
@@ -564,7 +668,9 @@
             </ul>
           </div>
           <div class="card s" style="--c:var(--pink)">
-            <h3>Rensselaer Polytechnic Institute</h3>
+            <div class="sch"><img src="assets/rpi.png" alt="Rensselaer Polytechnic Institute logo">
+              <h3>Rensselaer Polytechnic Institute</h3>
+            </div>
             <p class="meta">B.S., Computer Science, Minor in Economics <br> Aug. 2019 to Dec. 2022<br>GPA: 3.91</p>
             <p><strong>Coursework:</strong> Data Structures, Foundations of Computer Science, Computer Organization,
               Intro to Algorithms, Principles of Software, Database Systems, Programming Languages, Intro to A.I.,
@@ -618,12 +724,16 @@
 
       <section id="industry">
         <h2>Industry Experience</h2>
-        <p class="small">United Parcel Service (UPS), Mahwah, NJ. Applied data engineering and governance, 2020 to 2025.
-        </p>
+        <div class="ups"><img src="assets/ups.png" alt="UPS logo">
+          <div>
+            <h3>United Parcel Service (UPS)</h3>
+            <p>Mahwah, NJ &middot; 2020 to 2025</p>
+          </div>
+        </div>
         <div class="grid g3">
           <div class="card s" style="--c:var(--sky)">
             <h3>ISM Summer Intern, Enterprise Data Analytics</h3>
-            <p class="meta">Jun. to Aug. 2025</p>
+            <p class="meta"><strong>Jun. to Aug. 2025</strong></p>
             <ul class="b">
               <li>Developed a dynamic Razor Page using HTML and C# in Visual Studio, designed for deployment on the
                 company's internal web server.</li>
@@ -634,7 +744,7 @@
           </div>
           <div class="card s" style="--c:var(--mint)">
             <h3>ISM Co-op, Advanced Analytics Group</h3>
-            <p class="meta">Jan. to Aug. 2023</p>
+            <p class="meta"><strong>Jan. to Aug. 2023</strong></p>
             <ul class="b">
               <li>Constructed data models for various applications using the Erwin Data Modeler tool.</li>
               <li>Developed a Python program to retrieve all attributes for a dataset in the Axon repository using API
@@ -645,7 +755,7 @@
           </div>
           <div class="card s" style="--c:var(--pink)">
             <h3>ISM Summer Intern, Advanced Analytics Group</h3>
-            <p class="meta">Jun. 2020 to Aug. 2022</p>
+            <p class="meta"><strong>Jun. 2020 to Aug. 2022</strong></p>
             <ul class="b">
               <li>Developed Python, Java, and SQL programs to parse, transform, and migrate metadata into UPS's Metadata
                 Services Repository, including converting legacy data-element metamodels into updated standards.</li>
@@ -701,6 +811,21 @@
               context must be modeled.</dd>
           </dl>
         </details>
+        <details class="pj" style="--c:var(--pink)">
+          <summary><span class="ic">&#9729;&#65039;</span><span><b>Creating a VPC with the AWS CDK</b><small>Seton Hall
+                University
+                &middot; Jan. to May 2025 &middot; Java, AWS</small></span></summary>
+          <dl>
+            <dt>Objective</dt>
+            <dd>Provision a custom Virtual Private Cloud through code.</dd>
+            <dt>Methods</dt>
+            <dd>Built a fully configurable Java VPC builder with the AWS CDK, driven by a JSON configuration, supporting
+              dual-stack IPv4/IPv6, automated subnet CIDR allocation, NAT and Egress-Only Internet Gateways, and
+              multi-AZ subnet distribution.</dd>
+            <dt>Learned</dt>
+            <dd>Infrastructure can be configurable, reproducible code.</dd>
+          </dl>
+        </details>
         <details class="pj" style="--c:var(--rose)">
           <summary><span class="ic">&#127936;</span><span><b>NBA Team Success Prediction</b><small>Seton Hall University
                 &middot;
@@ -749,21 +874,6 @@
             <dd>Turning raw, high-volume time series into something people can read and act on.</dd>
           </dl>
         </details>
-        <details class="pj" style="--c:var(--pink)">
-          <summary><span class="ic">&#9729;&#65039;</span><span><b>Creating a VPC with the AWS CDK</b><small>Seton Hall
-                University
-                &middot; Jan. to May 2025 &middot; Java, AWS</small></span></summary>
-          <dl>
-            <dt>Objective</dt>
-            <dd>Provision a custom Virtual Private Cloud through code.</dd>
-            <dt>Methods</dt>
-            <dd>Built a fully configurable Java VPC builder with the AWS CDK, driven by a JSON configuration, supporting
-              dual-stack IPv4/IPv6, automated subnet CIDR allocation, NAT and Egress-Only Internet Gateways, and
-              multi-AZ subnet distribution.</dd>
-            <dt>Learned</dt>
-            <dd>Infrastructure can be configurable, reproducible code.</dd>
-          </dl>
-        </details>
       </section>
 
       <section id="research">
@@ -775,11 +885,16 @@
               that make them work. I like comparing methods head to head and understanding why one wins.</p>
           </div>
           <div class="card" style="--c:var(--mint)">
+            <h3>Sports analytics</h3>
+            <p>Rich performance data and clear outcomes. My injury, batting, and team-success models are a testbed for
+              these methods.</p>
+          </div>
+          <div class="card" style="--c:var(--pink)">
             <h3>Causal inference</h3>
             <p>What would change an outcome, not only who is at risk. When can observational data support claims about
               interventions?</p>
           </div>
-          <div class="card" style="--c:var(--pink)">
+          <div class="card" style="--c:var(--sky)">
             <h3>Longitudinal modeling</h3>
             <p>Trajectories over time: persistence and engagement among students and athletes, and how outcomes unfold.
             </p>
@@ -788,11 +903,6 @@
             <h3>Computational social science</h3>
             <p>Human behavior and decision making in educational and competitive settings, where context shapes choices.
             </p>
-          </div>
-          <div class="card" style="--c:var(--sky)">
-            <h3>Sports analytics</h3>
-            <p>Rich performance data and clear outcomes. My injury, batting, and team-success models are a testbed for
-              these methods.</p>
           </div>
           <div class="card" style="--c:var(--pink)">
             <h3>Human-centered data science</h3>
@@ -818,9 +928,9 @@
           <li>PowerShell</li>
           <li>JSON</li>
         </ul>
-        <h3>Machine learning and data science libraries</h3>
+        <h3>Machine Learning and Data Science Libraries</h3>
         <ul class="tags" style="--c:var(--mint)">
-          <li>scikit-learn</li>
+          <li>Scikit-learn</li>
           <li>PyTorch</li>
           <li>TensorFlow</li>
           <li>NumPy</li>
@@ -838,7 +948,7 @@
           <li>Data visualization</li>
           <li>Dashboarding</li>
         </ul>
-        <h3>Software and platforms</h3>
+        <h3>Software and Platforms</h3>
         <ul class="tags" style="--c:var(--sky)">
           <li>GitHub</li>
           <li>Erwin Data Modeler</li>
@@ -849,13 +959,11 @@
         </ul>
       </section>
 
-      <section id="cv">
-        <h2>CV</h2>
-        <p><a class="btn" href="assets/Jennifer%20Lawless%20CURRICULUM%20VITAE%20-%20No%20PII.pdf">Download CV (PDF)</a>
-        </p>
-        <div class="grid g2" style="margin-top:1rem">
-          <div class="card s" style="--c:var(--mint)">
-            <h3>Service and outreach</h3>
+      <section id="service">
+        <h2>Service &amp; Affiliations</h2>
+        <div class="grid g2">
+          <div class="card" style="--c:var(--mint)">
+            <h3>Service and Outreach</h3>
             <ul class="b">
               <li><strong>American Red Cross volunteer, 2016 to present:</strong> assisted logistics operations at the
                 Middletown, NY warehouse (inventory management, Microsoft Office documentation), took part in annual
@@ -866,8 +974,8 @@
                 through vTools.</li>
             </ul>
           </div>
-          <div class="card s" style="--c:var(--sky)">
-            <h3>Professional affiliations</h3>
+          <div class="card" style="--c:var(--sky)">
+            <h3>Professional Affiliations</h3>
             <ul class="b">
               <li>Institute of Electrical and Electronics Engineers (IEEE), 2024 to 2025</li>
               <li>Upsilon Pi Epsilon, Computer Science Honor Society, 2021 to 2022</li>
@@ -876,6 +984,14 @@
             </ul>
           </div>
         </div>
+      </section>
+
+      <section id="cv">
+        <h2>CV</h2>
+        <p>My full CV, with teaching, projects, honors, and affiliations.</p>
+        <p><a class="btn" href="assets/Jennifer%20Lawless%20CURRICULUM%20VITAE%20-%20No%20PII.pdf">Download CV (PDF)</a>
+        </p>
+
       </section>
     </main>
   </div>
